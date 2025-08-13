@@ -11,7 +11,7 @@ public class StickyKeysStructure extends Structure {
     public WinDef.DWORD dwFlags;
 
     @Override
-    protected List getFieldOrder() {
+    protected List<String> getFieldOrder() {
         return Arrays.asList("cbSize", "dwFlags");
     }
 }
